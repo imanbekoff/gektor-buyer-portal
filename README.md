@@ -10,7 +10,7 @@
 
 ## Технологии и архитектура
 
-React 19, TypeScript strict, Vite, CSS-переменные темы, Radix Select/Dialog, Zod-схемы данных, Vitest, Playwright, ESLint и GitHub Actions. Эталон `gektor-buyer-portal-v3.html` оставлен без изменений; дизайн и токены перенесены в CSS. Данные импортируются через независимый слой `src/data`, валидируются `src/domain`. Суммы хранятся целыми копейками. PDF в `public/materials` создан для этого прототипа, содержит вымышленные реквизиты и сумму 131 786,00 RUB.
+React 19, TypeScript strict, Vite, CSS-переменные тем, Radix Select/Dialog, Zod-схемы данных, Vitest, Playwright, ESLint и GitHub Actions. Утверждённый визуальный эталон перенесён в CSS и компоненты приложения. Данные импортируются через независимый слой `src/data`, валидируются `src/domain`. Суммы хранятся целыми копейками. PDF в `public/materials` создан для этого прототипа, содержит вымышленные реквизиты и сумму 131 786,00 RUB.
 
 ## Запуск и проверки
 
@@ -28,14 +28,14 @@ npm run build
 npm run preview
 ```
 
-## Публикация на Vercel
+## Публикация на GitHub Pages
 
-1. Создать GitHub-репозиторий и отправить исходники в ветку `main`.
-2. В Vercel выбрать **Add New → Project**, импортировать репозиторий.
-3. Framework preset: **Vite**, Build Command: `npm run build`, Output Directory: `dist`.
-4. Нажать Deploy. Проверить HTTPS URL, загрузку `/materials/invoice-demo.pdf` и прямое открытие страницы.
+1. Отправить исходники в ветку `main` репозитория `imanbekoff/gektor-buyer-portal`.
+2. В настройках репозитория открыть **Settings → Pages** и выбрать **GitHub Actions** в качестве источника публикации.
+3. Workflow `Deploy to GitHub Pages` проверит lint, TypeScript и unit-тесты, соберёт сайт с base `/gektor-buyer-portal/` и опубликует `dist`.
+4. После успешного workflow сайт будет доступен по адресу `https://imanbekoff.github.io/gektor-buyer-portal/`. PDF и favicon используют тот же base path.
 
-GitHub Actions выполняет lint, typecheck, Vitest и production build при push/PR. Playwright проверяет шесть ширин (360, 390, 768, 1280, 1440 и 1920 px), темы, поиск и фильтры, сценарии, документы, sticky header и доступность меню. Startup-регрессия отдельно открывает dev (`5173`) и production preview (`4173`), проверяет отрисовку React, ошибки консоли и SVG favicon. `npm run test:e2e` сначала собирает production, затем поднимает оба сервера; нужен установленный Chromium. Скриншоты desktop/mobile в обеих темах сохраняются в `test-results` и не коммитятся. Секреты и локальные настройки в репозиторий не входят.
+GitHub Actions запускает lint, typecheck, Vitest и production build при push/PR. Отдельный Pages workflow повторяет эти проверки перед deployment. Playwright проверяет шесть ширин (360, 390, 768, 1280, 1440 и 1920 px), темы, поиск и фильтры, сценарии, документы, sticky header и доступность меню. Startup-регрессия отдельно открывает dev (`5173`) и production preview (`4173`), проверяет отрисовку React, ошибки консоли и SVG favicon. `npm run test:e2e` сначала собирает production, затем поднимает оба сервера; нужен установленный Chromium. Скриншоты desktop/mobile в обеих темах сохраняются в `test-results` и не коммитятся. Секреты и локальные настройки в репозиторий не входят.
 
 ## Ограничения и серверная архитектура
 
