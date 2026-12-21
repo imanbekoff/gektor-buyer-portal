@@ -1,0 +1,4 @@
+﻿import {z} from 'zod';
+export const itemSchema=z.object({id:z.number(),clientName:z.string(),supplierName:z.string().nullable(),supplierSku:z.string().nullable(),quantity:z.number().positive(),unit:z.string(),unitPriceKopecks:z.number().int().nonnegative().nullable(),lineTotalKopecks:z.number().int().nonnegative().nullable(),shippingEta:z.string().nullable(),status:z.enum(['matched','pending'])});
+export const orderSchema=z.object({number:z.string(),paymentStatus:z.enum(['unpaid','paid']),processedCount:z.number(),totalCount:z.number(),currency:z.literal('RUB'),totalKopecks:z.number().int(),payer:z.object({name:z.string(),inn:z.string(),kpp:z.string(),address:z.string(),email:z.string(),isFictional:z.boolean(),note:z.string()}),invoice:z.object({number:z.string(),filename:z.string(),url:z.string(),isTraining:z.boolean(),note:z.string()}),items:z.array(itemSchema)});
+export type Order=z.infer<typeof orderSchema>; export type OrderItem=z.infer<typeof itemSchema>;

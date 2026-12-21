@@ -1,0 +1,30 @@
+/* Approved app-specific adjustments: sticky navigation and accessible Radix menus. */
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.scenario-trigger{height:38px;max-width:250px;padding:0 12px;display:flex;gap:12px;align-items:center;background:var(--surface2);border:1px solid var(--line);border-radius:9px;color:var(--ink);font:inherit;cursor:pointer}
+.scenario-trigger .scenario-chevron{display:block;width:16px;height:16px;flex:0 0 16px;color:var(--green);transform:rotate(90deg);transition:transform .18s ease}
+.scenario-trigger[data-state='open'] .scenario-chevron{transform:rotate(270deg)}
+@media(prefers-reduced-motion:reduce){.scenario-trigger .scenario-chevron{transition:none}}
+.select-content{z-index:100;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 34px #07162524;padding:5px;min-width:230px;animation:pop .14s ease-out}
+.select-item{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:7px;outline:0;color:var(--ink);cursor:pointer}
+.select-item[data-highlighted]{background:var(--surface2);color:var(--green)}
+.overlay{position:fixed;inset:0;z-index:100;background:#08142299;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:overlayIn .2s ease both}
+.drawer{position:fixed;z-index:101;inset:0 0 0 auto;width:min(490px,100vw);height:100dvh;max-height:100dvh;overflow:auto;margin:0;padding:24px;border:1px solid var(--line);border-radius:18px 0 0 18px;background:var(--surface);color:var(--ink);box-shadow:0 30px 90px #0004;animation:drawerIn .28s cubic-bezier(.2,.8,.2,1) both}
+.drawer>h2{margin:0 42px 22px 0;font-size:20px;letter-spacing:-.6px}
+.drawer .close{position:absolute;top:17px;right:17px;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--ink);font-size:20px}
+.drawer dl{display:grid;gap:0;margin:0}.drawer dt{margin-top:13px;color:var(--muted);font-size:12px}.drawer dd{margin:4px 0 0;font-weight:700;overflow-wrap:anywhere}
+.drawer .warning{margin:18px 0;padding:13px;border-radius:9px;background:var(--ambersoft);color:var(--amber);font-size:12px}
+.drawer .button{margin-top:10px}.drawer iframe{display:block;width:100%;height:min(68vh,760px);margin:16px 0;border:1px solid var(--line);background:white}
+.topnav a{display:flex;align-items:center;height:100%;position:relative;color:var(--muted);font-weight:650;text-decoration:none;white-space:nowrap;font-size:13px;transition:color .2s}.topnav a:hover{color:var(--ink)}
+#main,#items{scroll-margin-top:88px}
+@keyframes overlayIn{from{opacity:0}to{opacity:1}}@keyframes drawerIn{from{opacity:.8;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.segment-grid .seg{cursor:pointer}
+.segment-grid .seg:focus-visible{outline:2px solid #69f1c7;outline-offset:3px}
+.row-highlight{scroll-margin-top:96px;animation:positionFlash 2.2s cubic-bezier(.18,.8,.3,1) both}
+@keyframes positionFlash{0%,100%{background:transparent}12%,64%{background:color-mix(in srgb,var(--greensoft) 88%,var(--surface))}}
+@media(prefers-reduced-motion:reduce){.row-highlight{animation:none;background:var(--greensoft)}}
+
+/* Match V3 table column rhythm while preserving the compact mobile layout. */
+table{table-layout:fixed}th:nth-child(1),td:nth-child(1){width:22%}th:nth-child(2),td:nth-child(2){width:27%}th:nth-child(3),td:nth-child(3){width:11%}th:nth-child(4),td:nth-child(4){width:11%}th:nth-child(5),td:nth-child(5){width:11%}th:nth-child(6),td:nth-child(6){width:14%}th:nth-child(7),td:nth-child(7){width:4%}
+@media(max-width:760px){.drawer{padding:18px}#main,#items{scroll-margin-top:76px}table,tbody,tr,td{width:100%}table{table-layout:auto}th,td{width:auto}td[data-kind=source],td[data-kind=supplier],td[data-kind=qty],td[data-kind=price],td[data-kind=sum],td[data-kind=eta]{width:auto}}
+

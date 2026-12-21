@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4032 >>
+stream
+0.05 0.35 0.28 rg 0 760 595 82 re f
+BT /F2 10 Tf 0.78 0.93 0.84 rg 42 808 Td (GEKTOR  /  BUYER PORTAL) Tj ET
+BT /F2 21 Tf 1 1 1 rg 42 780 Td (TRAINING INVOICE) Tj ET
+BT /F2 11 Tf 0.72 0.14 0.12 rg 42 742 Td (NOT FOR PAYMENT) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.19 rg 42 716 Td (Invoice No. DEMO-853933) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.19 rg 42 694 Td (Buyer: LLC Training Buyer) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.19 rg 42 677 Td (TIN 0000000000   /   KPP 000000000) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.19 rg 42 661 Td (Educational address, building 0) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.19 rg 42 645 Td (buyer@example.com) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.19 rg 42 610 Td (All details are fictional. Demonstration document only.) Tj ET
+BT /F2 9 Tf 0.12 0.16 0.19 rg 42 572 Td (Item) Tj ET
+BT /F2 9 Tf 0.12 0.16 0.19 rg 350 572 Td (Qty) Tj ET
+BT /F2 9 Tf 0.12 0.16 0.19 rg 402 572 Td (Unit price, RUB) Tj ET
+BT /F2 9 Tf 0.12 0.16 0.19 rg 512 572 Td (Amount) Tj ET
+0.05 0.35 0.28 RG 0.6 w 42 562 m 553 562 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 542 Td (DEMO-001  PVC sewer pipe DN110 SN4, 3000 mm) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 542 Td (8) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 542 Td (2,038.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 542 Td (16,304.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 529 m 553 529 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 515 Td (DEMO-002  PVC sewer pipe DN110 SN4, 2000 mm) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 515 Td (32) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 515 Td (905.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 515 Td (28,960.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 502 m 553 502 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 488 Td (DEMO-003  PVC sewer elbow DN110, 45 deg) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 488 Td (12) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 488 Td (410.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 488 Td (4,920.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 475 m 553 475 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 461 Td (DEMO-004  PVC sewer elbow DN110, 87 deg) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 461 Td (10) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 461 Td (455.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 461 Td (4,550.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 448 m 553 448 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 434 Td (DEMO-005  PVC sewer tee DN110, 45 deg) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 434 Td (6) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 434 Td (980.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 434 Td (5,880.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 421 m 553 421 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 407 Td (DEMO-006  PVC sewer coupling DN110) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 407 Td (14) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 407 Td (265.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 407 Td (3,710.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 394 m 553 394 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 380 Td (DEMO-007  PVC sewer end cap DN110) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 380 Td (8) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 380 Td (190.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 380 Td (1,520.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 367 m 553 367 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 353 Td (DEMO-008  PVC sewer pipe DN160 SN4, 3000 mm) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 353 Td (10) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 353 Td (4,870.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 353 Td (48,700.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 340 m 553 340 l S
+BT /F1 8 Tf 0.12 0.16 0.19 rg 42 326 Td (DEMO-009  Sewer backwater valve DN110) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 355 326 Td (2) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 402 326 Td (8,621.00) Tj ET
+BT /F1 8 Tf 0.12 0.16 0.19 rg 512 326 Td (17,242.00) Tj ET
+0.82 0.86 0.88 RG 0.6 w 42 313 m 553 313 l S
+BT /F1 9 Tf 0.12 0.16 0.19 rg 42 281 Td (One requested item remains pending selection and is not priced.) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.19 rg 42 241 Td (PRELIMINARY TOTAL) Tj ET
+BT /F2 16 Tf 0.05 0.35 0.28 rg 398 239 Td (131,786.00 RUB) Tj ET
+BT /F1 8 Tf 0.35 0.40 0.42 rg 42 55 Td (This sample has no payment validity. Do not use for settlement.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (Gektor training invoice DEMO-853933) /Subject (Fictional demonstration document, not for payment) /Producer (Gektor Buyer Portal) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000004480 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+4639
+%%EOF
